@@ -1,0 +1,42 @@
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  box-sizing: border-box;
+  background: #f3f5fb;
+  color: #172033;
+  font-family: Arial, sans-serif;
+}
+
+.card {
+  width: min(100%, 520px);
+  padding: 36px;
+  box-sizing: border-box;
+  border: 1px solid #e2e7f0;
+  border-radius: 18px;
+  background: white;
+  text-align: center;
+  box-shadow: 0 12px 36px #1b2b4a18;
+}
+
+h1 {
+  color: #4936c7;
+}
+
+output {
+  display: block;
+  margin: 16px 0;
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+#details {
+  color: #5b6475;
+}
+
+.formula {
+  margin-top: 28px;
+  font-size: 1.2rem;
+}
